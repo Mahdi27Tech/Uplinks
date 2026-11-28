@@ -1,6 +1,6 @@
 import json, subprocess, time, random, base64
 
-HOST = "http://154.57.164.69:32705"
+HOST = "http://154.57.164.69:32705" #change to your url provided
 JAR = "cookies.txt"
 
 def curl(method, path, data=None, extra_headers=None, want_headers=False):
@@ -23,7 +23,7 @@ r = curl("POST", "/register",
 print("register status len:", len(r.stdout))
 
 r = curl("POST", "/login",
-         data=json.dumps({"username":user,"password":"password123"}),
+         data=json.dumps({"username":user,"password":"password123"}), 
          extra_headers=["Content-Type: application/json"])
 print("login status len:", len(r.stdout))
 
