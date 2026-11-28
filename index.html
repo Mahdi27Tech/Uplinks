@@ -200,6 +200,7 @@ createApp({ /* app data and methods */ }).mount("#app");
       <pre><code>GET /api/tickets/TICKET_ID/messages</code></pre>
       <p>The response contained a new message authored by <code>network.care.agent</code>. Its body held the agent browser's cookie string, including <code>session_token</code>.</p>
       <div class="callout">
+        <p>Full exploit script at <a href="https://github.com/Mahdi27Tech/Uplink/blob/main/explo.py">Exploit</a></p>
         <strong>Result:</strong> The token was disclosed through an agent-authored ticket reply. I used the extracted token as the challenge flag on the live HTB instance.
       </div>
     </section>
